@@ -12,7 +12,7 @@
 📍 Based in Dhaka, Bangladesh & currently pursuing my BSc in Computer Science at **Southeast University**.  
 🖥️ I’ve been **developing full-stack applications** since 2021, turning ideas into beautiful, scalable, and high-performance digital experiences.
 
-🌐 Here is my personal website: [**Click Me**](https://sazedulislam.netlify.app/)
+🌐 Here is my personal website: [**Click Me**](https://sazedulislam.me/)
 
 ---
 
